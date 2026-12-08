@@ -2,10 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,100:7c3aed&height=180&section=header&text=Euclides%20Marques&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=.NET%20Developer%20%E2%80%A2%20C%23%20%E2%80%A2%20ASP.NET%20Core%20%E2%80%A2%20SQL&descAlignY=60&descSize=16" width="100%" alt="Euclides Marques — .NET Developer" />
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-7c3aed?style=for-the-badge&logo=netlify&logoColor=white)](https://euclidesmarques-dev.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0f?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/euclides-marques)
-[![Email](https://img.shields.io/badge/Email-0a0a0f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:euclidesmarques270@gmail.com)
-[![Currículo](https://img.shields.io/badge/Currículo-0a0a0f?style=for-the-badge&logo=readthedocs&logoColor=white)](https://euclidesmarques-dev.netlify.app/curriculo/CV%20-%20Euclides%20Marques.pdf)
+[![Portfolio](https://img.shields.io/badge/Portf%C3%B3lio-7c3aed?style=flat-square&logo=netlify&logoColor=white)](https://euclidesmarques-dev.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/euclides-marques)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:euclidesmarques270@gmail.com)
+[![Curriculo](https://img.shields.io/badge/Curr%C3%ADculo-232F3E?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://euclidesmarques-dev.netlify.app/curriculo/CV%20-%20Euclides%20Marques.pdf)
 
 </div>
 
@@ -24,7 +24,7 @@ Desenvolvedor de software com foco em **back-end .NET e C#**, atuando também co
 
 | Período | Empresa | Cargo |
 |---|---|---|
-| dez/2025 — atual | **Certponto** | Desenvolvedor .NET |
+| dez/2025 — atual | **Certponto** | Desenvolvedor .NET Júnior |
 | jul/2024 — dez/2025 | **Moovefy** | Desenvolvedor .NET |
 | jul/2022 — jul/2024 | **Ctrl + Play** | Instrutor de Programação e Robótica |
 

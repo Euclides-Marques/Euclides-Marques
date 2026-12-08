@@ -24,7 +24,7 @@ Desenvolvedor de software com foco em **back-end .NET e C#**, atuando também co
 
 | Período | Empresa | Cargo |
 |---|---|---|
-| dez/2025 — atual | **Certponto** | Desenvolvedor .NET Júnior |
+| dez/2025 — atual | **Certponto** | Desenvolvedor .NET |
 | jul/2024 — dez/2025 | **Moovefy** | Desenvolvedor .NET |
 | jul/2022 — jul/2024 | **Ctrl + Play** | Instrutor de Programação e Robótica |
 
